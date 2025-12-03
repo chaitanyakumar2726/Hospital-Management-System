@@ -1,0 +1,7 @@
+curl -X POST http://localhost:8080/api/bills -H "Content-Type: application/json" -d '{
+  "patientId": 1,
+  "consultationFee": 100.0,
+  "labCharges": 50.0,
+  "medicineCharges": 20.0,
+  "billDate": "2025-12-01"
+}'
